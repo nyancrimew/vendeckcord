@@ -1,0 +1,73 @@
+{
+	"Name": "VenDeckCord",
+	"Version": "0.1.0.0",
+	"Author": "maia arson crimew",
+	"Actions": [
+		{
+			"Name": "Vencord Mute",
+			"UUID": "gay.crimew.vendeckcord.mute",
+			"Icon": "imgs/icons/mute",
+			"Tooltip": "Mute/Unmute in discord",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/mute_0",
+					"TitleAlignment": "middle",
+					"Name": "Unmuted"
+				},
+				{
+					"Image": "imgs/actions/mute_1",
+					"TitleAlignment": "middle",
+					"Name": "Muted"
+				}
+			]
+		},
+		{
+			"Name": "Vencord Deafen",
+			"UUID": "gay.crimew.vendeckcord.deafen",
+			"Icon": "imgs/icons/deafen",
+			"Tooltip": "Deafen/Undeafen in discord",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/deafen_0",
+					"TitleAlignment": "middle",
+					"Name": "Undeafened"
+				},
+				{
+					"Image": "imgs/actions/deafen_1",
+					"TitleAlignment": "middle",
+					"Name": "Deafened"
+				}
+			]
+		}
+	],
+	"Category": "VenDeckCord",
+	"CategoryIcon": "imgs/plugin/category",
+	"CodePath": "bin/plugin.js",
+	"Description": "Stream Deck and VenCord plugin to control discord over websocket. Stopgap while official discord integration is broken on macos.",
+	"Icon": "imgs/plugin/plugin",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "6.9"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"UUID": "gay.crimew.vendeckcord"
+}
